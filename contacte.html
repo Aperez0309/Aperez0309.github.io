@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="witdh-device-width, initial-scale=1">
+    <title>P2 - Arianna Perez</title>
+    <link rel="stylesheet" type="text/css" href="css/styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>El meu portafoli</h1>
+    </header>
+
+    <section>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inici</a></li>
+                <li><a href="sobre-mi.html">Sobre mi</a></li>
+                <li><a href="projectes.html">Projectes</a></li>
+                <li><a href="galeria.html">Galeria</a></li>
+                <li><a class="active" href="contacte.html">Contacte</a></li>
+            </ul>
+        </nav>
+
+        <article>
+            <h2>Contacta</h2>
+            <form name="formulari" id="formulari" action="gracies.html">
+                <fieldset>
+                    <legend>Dades personals</legend>
+
+                    <div class="grup-input">
+                        <label for="nom" class="obligatori">Nom i cognoms:</label>
+                        <input type="text" id="nom" name="nom" maxlength="30" size="30"
+                            placeholder="Escriu el teu nom i cognom" required>
+                        <span class="missatge-error">El nom i cognom és obligatori.</span>
+                    </div>
+
+                    <div class="grup-input">
+                        <label for="correu" class="obligatori">Correu electrònic:</label>
+                        <input type="email" id="correu" name="correu" maxlength="60" size="30"
+                            placeholder="Ex: joan@correu.com" required>
+                        <span class="missatge-error">Introdueix un correu vàlid (Paco@gmail.com).</span>
+                    </div>
+
+                    <div class="grup-input">
+                        <label for="nom" class="obligatori">Assumpte</label>
+                        <input type="text" id="Assumpte" name="Assumpte" maxlength="120" size="40"
+                            placeholder="Assumpte de contacte" required>
+                        <span class="missatge-error">Has d'escriure l'assumpte.</span>
+                    </div>
+
+                     <div class="grup-input">
+                        <label for="nom" >Missatge</label>
+                        <input type="text" id="Missatge" name="Missatge" maxlength="120" size="40"
+                            placeholder="Escriu un missatge" required>
+                    </div>
+
+                    <div class="grup-input">
+                        <div class="opcions">
+                            <input type="checkbox" id="condicions" name="condicions" value="acceptades" required>
+                            <label for="condicions" class="obligatori">
+                                Accepte les condicions d'ús.
+                            </label>
+                        </div>
+                        <span class="missatge-error">Has d'acceptar les condicions.</span>
+                    </div>
+
+                    <div class="botons">
+                        <button type="submit">Enviar formulari</button>
+                        <button type="reset">Esborrar dades</button>
+                    </div>
+
+
+
+                </fieldset>
+            </form>
+        </article>
+    </section>
+    <footer>
+        <p>By Arianna</p>
+    </footer>
+</body>
+
+</html>
